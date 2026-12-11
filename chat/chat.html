@@ -1,21 +1,49 @@
-<section id="lumina-chat" hidden aria-label="Atendimento virtual">
- <div class="lumina-header">
- <div><strong>Lumina Assistente</strong>
- <small>Sua assistente virtual</small></div>
- <button id="lumina-fechar" type="button"
- aria-label="Fechar chat">&times;</button>
- </div>
- <div id="lumina-mensagens" aria-live="polite">
- <div class="lumina-mensagem assistente">Olá! Seja bem-vindo(a)
-à Lumina Presentes! Como posso ajudar você hoje?</div>
- </div>
- <div class="lumina-aviso">
- Atendimento por IA. Não envie dados pessoais.
- </div>
- <form id="lumina-formulario">
- <input type="text" id="lumina-pergunta"
- placeholder="Digite sua mensagem..." aria-label="Sua mensagem"
- maxlength="1000" autocomplete="off" required>
- <button id="lumina-enviar" type="submit">Enviar</button>
- </form>
+<!-- Container principal do chat; começa oculto (hidden) até o usuário clicar no botão de abrir -->
+<section
+  id="lumina-chat"
+  role="dialog"
+  aria-labelledby="lumina-titulo"
+  hidden
+>
+  <!-- Cabeçalho com identificação da assistente e botão para fechar a janela -->
+  <div class="lumina-header">
+    <div>
+      <strong id="lumina-titulo">Lumina Assistente</strong>
+      <small>Sua assistente virtual</small>
+    </div>
+
+    <button
+      id="lumina-fechar"
+      type="button"
+      aria-label="Fechar chat"
+    >
+      &times;
+    </button>
+  </div>
+
+  <!-- Área rolável de mensagens; aria-live="polite" anuncia novas respostas sem interromper o usuário -->
+  <div id="lumina-mensagens" aria-live="polite" aria-relevant="additions">
+    <div class="lumina-mensagem assistente">
+      Olá! Seja bem-vindo(a) à Lumina Presentes! Como posso ajudar você hoje?
+    </div>
+  </div>
+
+  <!-- Aviso de transparência e segurança para o cliente -->
+  <div class="lumina-aviso">
+    Atendimento por IA. Não envie dados pessoais.
+  </div>
+
+  <!-- Formulário de entrada de mensagens (validado e enviado via JavaScript) -->
+  <form id="lumina-formulario" novalidate>
+    <input
+      type="text"
+      id="lumina-pergunta"
+      placeholder="Digite sua mensagem..."
+      aria-label="Sua mensagem"
+      maxlength="1000"
+      autocomplete="off"
+      required
+    >
+    <button id="lumina-enviar" type="submit">Enviar</button>
+  </form>
 </section>
