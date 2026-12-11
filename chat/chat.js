@@ -10,7 +10,7 @@ const firebaseConfig = {
 };
 
 // Substitua pela chave de site (site key) do reCAPTCHA Enterprise configurada no Firebase App Check
-const chaveRecaptcha = "SUA_CHAVE_DE_SITE_RECAPTCHA";
+const chaveRecaptcha = "6Le7iUQuAAAAAMwJJoHd0naRkMYOv_MIFc-jzUu4";
 
 let conversa;         // Armazena a sessão ativa do chat com o modelo de IA
 let carregado = false;  // Controla se o HTML do chat já foi inserido no DOM
